@@ -1,1 +1,7 @@
-PLACEHOLDER
+Flask==2.2.5
+opencv-python-headless
+fer
+gunicorn
+numpy
+pandas
+Pillow
